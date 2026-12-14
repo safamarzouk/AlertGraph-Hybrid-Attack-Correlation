@@ -165,7 +165,12 @@ AlertGraph is intended for research, teaching, and authorized cybersecurity envi
 
 ## Authors & references
 
-AlertGraph is a collaborative academic project. This repository is maintained under [Aym3nGharbi](https://github.com/Aym3nGharbi). See the [repository contributor history](https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation/graphs/contributors) for public Git attribution.
+AlertGraph is a collaborative academic cybersecurity research project developed by:
+
+- [Safa Marzouk](https://github.com/safamarzouk)
+- [Aymen Gharbi](https://github.com/Aym3nGharbi)
+
+The [original repository](https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation) is maintained by Aymen Gharbi. See the [repository contributor history](https://github.com/Aym3nGharbi/AlertGraph-Hybrid-Attack-Correlation/graphs/contributors) for public Git attribution.
 
 - [AIT Alert Data Set (AIT-ADS)](https://zenodo.org/records/8263181) and Landauer, Skopik, and Wurzenberger, [Introducing a New Alert Data Set for Multi-Step Attack Analysis](https://doi.org/10.1145/3675741.3675748).
 - [SOCBED](https://github.com/fkie-cad/socbed) and [Reproducible and Adaptable Log Data Generation for Sound Cybersecurity Experiments](https://arxiv.org/abs/2111.07847).
